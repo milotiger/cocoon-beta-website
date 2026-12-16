@@ -1,351 +1,203 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#fbf8f0">
-  <link rel="alternate" hreflang="vi" href="./index.html">
-  <link rel="alternate" hreflang="en" href="./en.html">
-  <title>Trường Mầm non Cocoon Montessori Đà Nẵng | Đặt lịch tham quan</title>
-  <meta name="description" content="Trường mầm non Montessori 100% tiếng Anh tại Đà Nẵng, nơi trẻ phát triển tính tự lập, sự tự tin và tình yêu học tập suốt đời qua trải nghiệm thực hành.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/main.css?v=20260731-12">
-  <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f5f0">
+<meta name="robots" content="noindex">
+<title>Coming Soon | Website Under Construction</title>
+<meta name="description" content="Our new website is under construction. Please check back soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Fraunces:opsz,wght@9..144,600&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --card: #ffffff;
+    --ink: #24231f;
+    --muted: #6b675e;
+    --accent: #4f6b45;
+    --accent-soft: #e6ecdf;
+    --line: #e5e0d4;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(circle at 15% 10%, var(--accent-soft) 0, transparent 40%),
+      radial-gradient(circle at 90% 90%, #efe7d6 0, transparent 45%),
+      var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: clamp(1.25rem, 5vw, 3rem) 1.25rem;
+  }
+
+  .card {
+    width: min(640px, 100%);
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: clamp(2rem, 6vw, 3.5rem) clamp(1.5rem, 6vw, 3.5rem);
+    text-align: center;
+    box-shadow: 0 30px 60px -35px rgba(40, 50, 35, .35);
+  }
+
+  .icon {
+    width: clamp(72px, 16vw, 96px);
+    height: clamp(72px, 16vw, 96px);
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .icon svg { width: 52%; height: 52%; }
+  .icon .gear { transform-origin: 12px 12px; animation: spin 8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .35rem .85rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+  .badge .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: pulse 1.8s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.9rem, 6vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -.01em;
+    margin: 1rem 0 .9rem;
+  }
+  p.lead {
+    margin: 0 auto 2rem;
+    max-width: 30rem;
+    color: var(--muted);
+    font-size: clamp(1rem, 2.4vw, 1.1rem);
+  }
+
+  .progress { max-width: 22rem; margin: 0 auto 2rem; text-align: left; }
+  .progress-label { display: flex; justify-content: space-between; font-size: .85rem; color: var(--muted); margin-bottom: .45rem; }
+  .bar { height: 8px; border-radius: 999px; background: var(--line); overflow: hidden; }
+  .bar span {
+    display: block;
+    height: 100%;
+    width: 0;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--accent), #84a274);
+    transition: width 1.2s ease;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: .75rem 1.5rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .btn:hover { background: #3c5435; transform: translateY(-1px); }
+  .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  footer {
+    text-align: center;
+    font-size: .85rem;
+    color: var(--muted);
+    padding: 1rem 1rem calc(1.25rem + env(safe-area-inset-bottom));
+  }
+
+  @media (max-width: 480px) {
+    .card { border-radius: 22px; }
+    .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .icon .gear, .badge .dot { animation: none; }
+    .bar span, .btn { transition: none; }
+  }
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav-shell">
-      <a class="brand" href="#top" aria-label="Cocoon Montessori - trang chủ">
-        <img src="assets/brand-lockup.jpg" alt="Cocoon Education">
-        <span>Cocoon Montessori Preschool</span>
-      </a>
-      <div class="nav-actions">
-        <a class="header-lang" href="en.html" lang="en" aria-label="Chuyển sang tiếng Anh">
-          EN
-        </a>
-        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-      <nav class="nav-main" id="site-nav" data-nav-main aria-label="Điều hướng chính">
-        <a href="#triethoc">Triết lý</a>
-        <a href="#chuongtrinh">Chương trình</a>
-        <a href="#doisong">Đời sống</a>
-        <a href="#taisao">Vì sao Cocoon</a>
-        <a href="#tuyensinh">Tuyển sinh</a>
-        <span class="social-links" aria-label="Mạng xã hội Cocoon">
-          <a class="social-link" href="https://www.facebook.com/CocoonMontessoriPreschool/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Cocoon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.8-.1-1.6-.2-2.4-.2-2.4 0-4.1 1.5-4.1 4.2v2.3H7.7V13h2.7v8h3.2Z"/></svg></a>
-          <a class="social-link" href="https://www.instagram.com/cocoon_montessori_danang/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Cocoon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.7" r="1" class="social-dot"/></svg></a>
-          <a class="social-link" href="https://www.tiktok.com/@cocoon_montessori_danang" target="_blank" rel="noopener noreferrer" aria-label="TikTok Cocoon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 3c.3 2.5 1.7 4 4.2 4.2v3.1a8 8 0 0 1-4.2-1.4v6.3a6.2 6.2 0 1 1-5.3-6.1v3.2a3 3 0 1 0 2.1 2.9V3h3.2Z"/></svg></a>
-        </span>
-        <a class="nav-lang" href="en.html" lang="en">EN</a>
-        <a class="nav-cta" href="#datlich">Đặt lịch tham quan</a>
-      </nav>
+<main>
+  <section class="card" aria-labelledby="title">
+    <div class="icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <g class="gear">
+          <circle cx="12" cy="12" r="3.2"/>
+          <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/>
+        </g>
+      </svg>
     </div>
-  </header>
 
-  <main id="top">
-    <section class="hero">
-      <img class="hero-image" src="assets/images/real-curriculum-butterfly.jpg" alt="Trẻ Cocoon tự mình làm việc với giáo cụ Montessori trong lớp học" width="1350" height="1800" fetchpriority="high">
-      <div class="hero-wash"></div>
-      <div class="wrap hero-content">
-        <p class="eyebrow">Cocoon Montessori · Đà Nẵng</p>
-        <h1>Một nơi để con tự mình lớn lên.</h1>
-        <p class="hero-lead">Trường mầm non Montessori 100% tiếng Anh tại Đà Nẵng, nơi trẻ phát triển tính tự lập, sự tự tin và tình yêu học tập suốt đời qua những trải nghiệm thực hành.</p>
-        <div class="button-row">
-          <a class="btn btn-primary" href="#datlich">Đặt lịch tham quan</a>
-          <a class="btn btn-light" href="#chuongtrinh">Khám phá chương trình</a>
-        </div>
-      </div>
-    </section>
+    <span class="badge"><span class="dot" aria-hidden="true"></span>Under construction</span>
+    <h1 id="title">We're building something new.</h1>
+    <p class="lead">Our website is currently being updated and will be back shortly. Thank you for your patience — please check back soon.</p>
 
-    <section class="stats" aria-label="Điểm nổi bật">
-      <div class="wrap stats-grid">
-        <div><strong>2.000m²</strong><span>Khuôn viên cho trẻ</span></div>
-        <div><strong>60%</strong><span>Không gian xanh</span></div>
-        <div><strong>100%</strong><span>Tiếng Anh cả ngày</span></div>
-        <div><strong>AMI</strong><span>Đội ngũ được đào tạo</span></div>
-        <div><strong>Boutique</strong><span>Ngôi trường tinh gọn, trân trọng và nuôi dưỡng tiềm năng riêng của từng trẻ</span></div>
-      </div>
-    </section>
-
-    <section id="triethoc" class="section philosophy">
-      <div class="wrap">
-        <div class="section-intro narrow">
-          <p class="eyebrow">Triết lý của chúng tôi</p>
-          <h2>Trẻ là kiến trúc sư cho chính sự trưởng thành của mình.</h2>
-        </div>
-        <div class="statement-grid">
-          <article>
-            <span>Tầm nhìn</span>
-            <p>Chúng tôi hướng đến một thế hệ tự tin, giàu lòng trắc ẩn và có tư duy toàn cầu; yêu việc học suốt đời, trân trọng sự đa dạng và đóng góp tích cực cho một thế giới tốt đẹp hơn.</p>
-          </article>
-          <article>
-            <span>Sứ mệnh</span>
-            <p>Chúng tôi mang đến nền giáo dục quốc tế chất lượng cao trong một môi trường nuôi dưỡng, hòa nhập và đa văn hóa, giúp mỗi trẻ phát triển toàn diện.</p>
-          </article>
-        </div>
-
-        <div class="editorial editorial-soft">
-          <figure class="editorial-media">
-            <img src="assets/images/real-philosophy-montessori.jpg" alt="Hai trẻ cùng làm việc với giáo cụ Montessori trong lớp học thật tại Cocoon" width="1350" height="1800" loading="lazy">
-          </figure>
-          <div class="editorial-copy">
-            <p class="kicker">Phương pháp Montessori</p>
-            <h3>Quan sát trước. Chuẩn bị kỹ. Lùi lại đúng lúc.</h3>
-            <p>Giáo dục Montessori đích thực bắt đầu từ sự quan sát. Đội ngũ giáo viên Montessori giàu kinh nghiệm chuẩn bị một môi trường học tập thực hành được thiết kế cẩn trọng, nơi trẻ tự do khám phá, đưa ra những lựa chọn có ý nghĩa, phát triển tính tự lập, củng cố tư duy phản biện và xây dựng sự tự tin cần thiết để thành công ở trường học và trong những chặng đường tiếp theo.</p>
-          </div>
-        </div>
-
-        <div class="embrace-block">
-          <div class="embrace-title">
-            <p class="eyebrow">Giá trị cốt lõi</p>
-            <h2>EMBRACE</h2>
-            <p>Bảy cách chúng tôi chào đón mỗi đứa trẻ như chính con người của em.</p>
-          </div>
-          <div class="embrace-list">
-            <div><b>E</b><span><strong>Exploration</strong> · Khám phá và học hỏi</span></div>
-            <div><b>M</b><span><strong>Multiculturalism &amp; Global Citizenship</strong> · Đa văn hoá và công dân toàn cầu</span></div>
-            <div><b>B</b><span><strong>Belonging / Familiarity</strong> · Cảm giác thân thuộc và được kết nối</span></div>
-            <div><b>R</b><span><strong>Respect for Human &amp; Nature</strong> · Tôn trọng con người và thiên nhiên</span></div>
-            <div><b>A</b><span><strong>Adaptability</strong> · Thích nghi linh hoạt</span></div>
-            <div><b>C</b><span><strong>Creativity</strong> · Tư duy đổi mới</span></div>
-            <div><b>E</b><span><strong>Everlasting love of learning</strong> · Tình yêu học tập không giới hạn</span></div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <aside class="mini-cta">
-      <div class="wrap"><p>Triết lý chỉ thật sự có ý nghĩa khi bạn nhìn thấy nó trong một lớp học.</p><a class="btn btn-primary" href="#datlich">Đến và cảm nhận</a></div>
-    </aside>
-
-    <section id="chuongtrinh" class="section section-tint">
-      <div class="wrap">
-        <div class="section-intro">
-          <p class="eyebrow">Chương trình</p>
-          <h2>Mỗi chặng đường có một nhịp riêng.</h2>
-          <p>Ba môi trường liền mạch, được chuẩn bị theo đúng nhu cầu phát triển của trẻ.</p>
-        </div>
-        <div class="age-grid">
-          <article class="age-card age-card-one">
-            <div class="age-visual"></div>
-            <div class="age-body"><span>15 – 30 tháng</span><h3>Larva</h3><p>Chương trình Nhà trẻ mang đến một môi trường Montessori nuôi dưỡng, nơi trẻ học qua các hoạt động thực hành tự chọn, giúp phát triển tính tự lập, ngôn ngữ, vận động và sự tự tin.</p><span class="schedule-note">Lịch sinh hoạt đang được cập nhật</span></div>
-          </article>
-          <article class="age-card age-card-two">
-            <div class="age-visual"></div>
-            <div class="age-body"><span>30 tháng – 5 tuổi</span><h3>Caterpillar / Pupa</h3><p>Trong các lớp học 100% tiếng Anh, trẻ khám phá, đặt câu hỏi và tìm tòi qua những trải nghiệm Montessori đích thực, qua đó xây dựng nền tảng ngôn ngữ vững vàng, khả năng tập trung, sáng tạo, tư duy phản biện và những kết nối xã hội có ý nghĩa.</p><span class="schedule-note">Lịch sinh hoạt đang được cập nhật</span></div>
-          </article>
-          <article class="age-card age-card-three">
-            <div class="age-visual"></div>
-            <div class="age-body"><span>5 – 6 tuổi</span><h3>Butterfly</h3><p>Chương trình Montessori Mẫu giáo chuẩn bị cho trẻ chuyển tiếp tự tin vào tiểu học bằng cách phát triển tính tự lập, sự tò mò, khả năng thích ứng cùng nền tảng vững chắc về đọc viết, toán học và kỹ năng cảm xúc – xã hội, tất cả trong một môi trường học tập 100% tiếng Anh đầy hứng khởi.</p><span class="schedule-note">Lịch sinh hoạt đang được cập nhật</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="doisong" class="section">
-      <div class="wrap">
-        <div class="section-intro narrow">
-          <p class="eyebrow">Một ngày ở Cocoon</p>
-          <h2>Chân trần trên cỏ. Bàn tay trong đất. Một câu hỏi mới mỗi ngày.</h2>
-        </div>
-        <div class="life-feature">
-          <img src="assets/images/real-school-life.jpg" alt="Trẻ cùng giáo viên khám phá thiên nhiên trong hoạt động ngoài trời tại Cocoon" width="1800" height="1350" loading="lazy">
-          <div class="life-caption">
-            <div><strong>Công việc Montessori</strong><span>Trẻ tự chọn và tập trung theo cách khiến cả người lớn ngạc nhiên.</span></div>
-            <div><strong>Ngoài trời</strong><span>Cỏ, đất, nước và những cuộc gặp gỡ bất ngờ với thiên nhiên.</span></div>
-            <div><strong>Bữa ăn</strong><span>Bữa sáng, trái cây, bữa trưa và bữa xế được thiết kế đủ dưỡng chất.</span></div>
-            <div><strong>Buổi chiều</strong><span>Nghệ thuật, âm nhạc, nấu ăn và khoa học mở rộng thế giới của trẻ.</span></div>
-          </div>
-        </div>
-        <section class="facilities-block" id="cosovatchat" aria-labelledby="facilities-title">
-          <div class="section-intro"><p class="eyebrow">Cơ sở vật chất</p><h2 id="facilities-title">Không gian thật cho những trải nghiệm thật.</h2></div>
-          <div class="facility-grid">
-            <article><img src="assets/images/real-facility-canteen.jpg" alt="Không gian canteen thật với bàn ghế vừa tầm trẻ tại Cocoon" width="2560" height="1920" loading="lazy"><div><span>01</span><h3>Canteen</h3><p>Không gian bữa ăn và thực hành được chuẩn bị vừa tầm trẻ.</p></div></article>
-            <article><img src="assets/images/real-facility-grass-playground.jpg" alt="Sân cỏ nhiều bóng cây tại Cocoon" width="1350" height="1800" loading="lazy"><div><span>02</span><h3>Sân chơi cỏ</h3><p>Một khoảng xanh rộng để chạy, vận động và nghỉ dưới tán cây.</p></div></article>
-            <article><img src="assets/images/real-facility-sandpit.jpg" alt="Hố cát và khu leo núi ngoài trời rợp bóng cây tại Cocoon" width="1920" height="2560" loading="lazy"><div><span>03</span><h3>Hố cát</h3><p>Nơi trẻ đào, xây và cảm nhận thế giới bằng đôi tay.</p></div></article>
-            <article><img src="assets/images/real-facility-indoor-playhouse.jpg" alt="Nhà chơi gỗ trong nhà tại Cocoon" width="2560" height="1920" loading="lazy"><div><span>04</span><h3>Nhà chơi trong nhà</h3><p>Cấu trúc gỗ mở khuyến khích vận động và trò chơi tưởng tượng.</p></div></article>
-            <article><img src="assets/images/real-facility-outdoor-playhouse.jpg" alt="Khu nhà chơi ngoài trời màu xanh với cầu lưới và cầu trượt tại Cocoon" width="2560" height="1920" loading="lazy"><div><span>05</span><h3>Nhà chơi ngoài trời</h3><p>Những lối đi, cầu và góc ẩn mình giữa thiên nhiên.</p></div></article>
-            <article><img src="assets/images/real-facility-splash-area.jpg" alt="Khu vui chơi với nước ngoài trời tại Cocoon" width="1350" height="1800" loading="lazy"><div><span>06</span><h3>Khu vui chơi với nước</h3><p>Không gian mát lành cho khám phá cảm giác và vận động.</p></div></article>
-          </div>
-        </section>
-        <div class="events-block" id="events">
-          <div class="events-head"><div><p class="eyebrow">Những dịp bên nhau</p><h2>Sự kiện trong năm</h2></div><a class="btn btn-outline" href="https://drive.google.com/drive/u/0/folders/1j4eqArhO3ttA5C1Z8Os0ZJ8kxQcvIh4J" rel="noopener">Xem lịch &amp; thực đơn mới nhất</a></div>
-          <div class="event-strip">
-            <article><img src="assets/images/real-event-art-day.jpg" alt="Trẻ Cocoon trưng bày tác phẩm nghệ thuật" width="1800" height="1350" loading="lazy"><div><strong>Ngày hội nghệ thuật</strong><span>Mỗi tác phẩm là một câu chuyện riêng.</span></div></article>
-            <article><img src="assets/images/real-event-picnic.jpg" alt="Trẻ cùng chuẩn bị bữa ăn dã ngoại tại Cocoon" width="1800" height="1523" loading="lazy"><div><strong>Ngày hội dã ngoại</strong><span>Thức ăn, thiên nhiên và niềm vui bên bạn bè.</span></div></article>
-            <article><img src="assets/images/real-event-seasonal.jpg" alt="Không gian lễ hội theo mùa được trang trí tại Cocoon" width="1800" height="1350" loading="lazy"><div><strong>Lễ hội theo mùa</strong><span>Tết, Giáng sinh và những ngày đặc biệt.</span></div></article>
-            <article><img src="assets/images/real-event-science-day.jpg" alt="Trẻ và giáo viên trong ngày hội khoa học Cocoon" width="1350" height="1800" loading="lazy"><div><strong>Ngày hội khoa học</strong><span>Thử nghiệm, đặt câu hỏi và cùng nhau khám phá.</span></div></article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="taisao" class="section why-section">
-      <div class="wrap">
-        <div class="section-intro narrow light">
-          <p class="eyebrow">Vì sao Cocoon</p>
-          <h2>Được xây khác đi, vì một lý do.</h2>
-        </div>
-        <div class="reason-list">
-          <article class="reason reason-wide">
-            <img src="assets/images/real-why-campus-children.jpg" alt="Trẻ vui chơi và vận động trên sân cỏ xanh tại Cocoon" width="960" height="1280" loading="lazy">
-            <div><span>01</span><h3>Một khuôn viên để chạy, leo trèo và lớn lên</h3><p>Hầu hết trường mầm non có một sân chơi. Cocoon có cả một thế giới. Khuôn viên Montessori rộng 2.000m² của chúng tôi có 60% không gian xanh với cây cối, vườn, cát, nước và các khu vui chơi tự nhiên, nơi trẻ có thể khám phá, xây dựng sự tự tin, phát triển kỹ năng vận động thô và kết nối với thiên nhiên mỗi ngày.</p></div>
-          </article>
-          <article class="reason">
-            <img src="assets/images/real-why-classroom.jpg" alt="Trẻ tập trung với giáo cụ trong lớp Montessori thật tại Cocoon" width="1350" height="1800" loading="lazy">
-            <div><span>02</span><h3>Lớp học dành cho trẻ, không phải cho giáo viên</h3><p>Mọi thứ đều vừa tầm tay, có trật tự và mời gọi sự tự lập. Sự yên tĩnh đến từ việc trẻ thật sự say mê công việc của mình.</p></div>
-          </article>
-          <article class="reason reason-reverse">
-            <img src="assets/images/real-why-guide.jpg" alt="Giáo viên Cocoon đồng hành cùng trẻ trong hoạt động ngoài trời" width="1800" height="1350" loading="lazy">
-            <div><span>03</span><h3>Đội ngũ Montessori được đào tạo AMI</h3><p>Những người hướng dẫn biết quan sát trước khi can thiệp, chuẩn bị trước khi dạy và lùi lại khi trẻ sắp tự tìm ra câu trả lời.</p></div>
-          </article>
-          <article class="reason">
-            <img src="assets/images/real-why-english-prewriting.jpg" alt="Trẻ luyện nét viết trên bảng xúc giác trong lớp Cocoon" width="1920" height="2560" loading="lazy">
-            <div><span>04</span><h3>Tiếng Anh được thấm, không phải học thuộc</h3><p>Chương trình Montessori 100% tiếng Anh giúp trẻ được bao quanh bởi tiếng Anh suốt cả ngày. Thông qua trò chuyện, học tập thực hành, kể chuyện, âm nhạc và vui chơi, trẻ phát triển tự nhiên các kỹ năng nghe, nói và giao tiếp trong những năm tháng ngôn ngữ được tiếp thu dễ dàng nhất.</p></div>
-          </article>
-          <article class="reason reason-reverse">
-            <img src="assets/images/real-why-tuition-montessori.jpg" alt="Trẻ tập trung khám phá học cụ màu sắc Montessori tại Cocoon" width="1920" height="2560" loading="lazy">
-            <div><span>05</span><h3>Học phí minh bạch và dễ dự toán</h3><p>Chính sách học phí đơn giản, minh bạch của chúng tôi không có chi phí ẩn và chỉ chênh lệch nhỏ giữa các nhóm tuổi. Chúng tôi mong muốn nền giáo dục Montessori chất lượng cao, 100% tiếng Anh trở nên dễ tiếp cận, dễ dự toán và thuận tiện để các gia đình lên kế hoạch.</p></div>
-          </article>
-          <article class="reason">
-            <img src="assets/images/real-why-ready.jpg" alt="Trẻ tự tin khám phá khu vườn Cocoon" width="1350" height="1800" loading="lazy">
-            <div><span>06</span><h3>Một nền tảng vững vàng sau mầm non</h3><p>Trẻ rời Cocoon không chỉ sẵn sàng vào tiểu học. Các em biết cách học: độc lập, tò mò và tự tin.</p></div>
-          </article>
-        </div>
-
-        <section class="testimonials" id="testimonials" aria-labelledby="testimonial-title">
-          <p class="eyebrow">Lời thật từ phụ huynh</p>
-          <h2 id="testimonial-title">Những lời nhắn được gửi từ chính gia đình Cocoon.</h2>
-          <div class="testimonial-carousel" data-carousel>
-            <div class="carousel-head">
-              <p class="carousel-status" data-carousel-status aria-live="polite">1–3 / 16</p>
-              <div class="carousel-controls" aria-label="Điều khiển lời nhắn phụ huynh">
-                <button class="carousel-button" type="button" data-carousel-prev aria-label="Xem các lời nhắn trước">←</button>
-                <button class="carousel-button" type="button" data-carousel-next aria-label="Xem các lời nhắn tiếp theo">→</button>
-              </div>
-            </div>
-            <div class="quote-viewport" data-carousel-viewport tabindex="0" aria-label="16 lời nhắn thật từ phụ huynh Cocoon">
-              <div class="quote-track">
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-02.jpg" alt="Thư viết tay của gia đình Cap gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Chúng tôi rất vui vì đã chọn Cocoon là ngôi trường đầu tiên của Cap. Thật tuyệt khi thấy con hạnh phúc và yêu thích việc đến trường mỗi ngày.”</p><footer>Gia đình Cap</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-03.jpg" alt="Thư viết tay của gia đình Gấu và Vivi gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Cảm ơn các cô đã trao cho Gấu những ký ức đầu đời thật đẹp ở trường. Gấu và Vivi sẽ nhớ Cocoon rất nhiều.”</p><footer>Gia đình Gấu &amp; Vivi</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-04.jpg" alt="Thư viết tay của Bảo Minh gửi các cô Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Năm học này là một hành trình tuyệt vời. Con đã học nhiều điều mới, có những người bạn tốt và tạo nên thật nhiều kỷ niệm.”</p><footer>Bảo Minh</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-01.jpg" alt="Thư viết tay của gia đình Mây gửi các cô Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Mây luôn rất vui khi được ở cùng các cô. Các cô là một phần lớn trong thế giới nhỏ bé của con.”</p><footer>Gia đình Mây</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-05.jpg" alt="Thư cảm ơn viết tay của mẹ Louis gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Gia đình rất vui khi thấy Louis hào hứng tham gia các hoạt động ở trường mỗi ngày. Cocoon là một ngôi trường mầm non tuyệt vời!”</p><footer>Cassie · mẹ của Louis</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-06.jpg" alt="Thư viết tay của gia đình Jiem gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Gia đình thật sự trân trọng các cô và nhà trường. Các cô đã đồng hành rất tốt để Jiem tiến bộ từng ngày khi đến lớp.”</p><footer>Gia đình Jiem</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-07.jpg" alt="Thư cảm ơn viết tay của gia đình Kat gửi các cô Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Cảm ơn cô Hannah, cô Julie, cô Loan và cô Chanh. Kat đã ở Cocoon từ khi 14 tháng tuổi và rất yêu các cô.”</p><footer>Gia đình Kat</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-08.jpg" alt="Thư viết tay của gia đình Bánh Mì gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Cảm ơn các cô vì tình yêu thương, sự hướng dẫn và khích lệ dành cho Bánh Mì trong suốt năm học.”</p><footer>Gia đình Bánh Mì</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-09.jpg" alt="Thư viết tay của gia đình Danny gửi lớp Caterpillar" width="1350" height="1800" loading="lazy"><div><p>“Cảm ơn một năm tuyệt vời đầy ắp việc học, tiếng cười và tình bạn. Danny đã trưởng thành rất nhiều và luôn yêu lớp học của mình.”</p><footer>Gia đình Danny</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-10.jpg" alt="Lời nhận xét viết tay của gia đình Bảo Bảo" width="1350" height="1800" loading="lazy"><div><p>“Hoạt động ở trường rất bổ ích, giáo viên thân thiện — Bảo Bảo về siêu dễ thương.”</p><footer>Gia đình Bảo Bảo</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-11.jpg" alt="Thư cảm ơn viết tay của gia đình Phô Mai gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Cảm ơn các cô đã lấp đầy mỗi ngày của Phô Mai bằng tiếng cười, việc học và tình yêu thương. Con luôn háo hức đến trường.”</p><footer>Gia đình Phô Mai</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-12.jpg" alt="Thư viết tay của gia đình Chun gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Một năm thật tuyệt vời. Cảm ơn các cô đã hướng dẫn con và cảm ơn các bạn đã dành cho con thật nhiều yêu thương.”</p><footer>Gia đình Chun</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-13.jpg" alt="Thư viết tay của bố mẹ Mark gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Mark đã đạt kết quả tiếng Anh rất tốt và con tự hào, hạnh phúc khi trở thành một học sinh tốt nghiệp từ Cocoon.”</p><footer>Bố mẹ Mark</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-14.jpg" alt="Thư viết tay của bố mẹ Gideon gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Chúng tôi rất hạnh phúc khi con được bao quanh bởi những con người đáng mến. Cảm ơn mỗi ngày đầy hoạt động, kiên nhẫn và tử tế.”</p><footer>Gideon &amp; bố mẹ</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-15.jpg" alt="Thư viết tay của gia đình David gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Cảm ơn những kỷ niệm đẹp, chương trình tuyệt vời và bầu không khí ấm áp mà Cocoon tạo nên cho các con mỗi ngày.”</p><footer>Gia đình David</footer></div></blockquote>
-                <blockquote class="testimonial-card"><img src="assets/images/real-testimonial-16.jpg" alt="Thư nhận xét viết tay của phụ huynh Klimant gửi Cocoon" width="1350" height="1800" loading="lazy"><div><p>“Chúng tôi trân trọng sự quan tâm Cocoon dành cho từng trẻ và cách nhà trường hỗ trợ sự phát triển toàn diện, giúp các con cảm thấy an toàn và được thấu hiểu.”</p><footer>Gia đình Klimant</footer></div></blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <div class="closing-cta">
-          <span>Hãy tự mình cảm nhận.</span>
-          <h2>Một buổi tham quan thường trả lời được nhiều hơn một trang web.</h2>
-          <a class="btn btn-primary" href="#datlich">Đặt lịch tham quan</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="tuyensinh" class="section admissions">
-      <div class="wrap">
-        <div class="admission-hero">
-          <div><p class="eyebrow">Tuyển sinh</p><h2>Mỗi hành trình đẹp đều bắt đầu bằng một chuyến ghé thăm.</h2><p>Không giấy tờ. Không áp lực. Chỉ là cơ hội để nhìn thấy Cocoon trong một ngày học thật.</p></div>
-          <img src="assets/images/real-admissions-reception.jpg" alt="Khu vực lễ tân thật tại Cocoon chào đón các gia đình" width="1800" height="1200" loading="lazy">
-        </div>
-        <div class="enrollment-band"><strong>Đang tiếp nhận đăng ký tham quan &amp; tư vấn năm học 2026–2027.</strong><span>Số chỗ theo từng lớp có giới hạn.</span></div>
-
-        <div class="booking-layout" id="datlich">
-          <div class="booking-copy">
-            <p class="eyebrow">Đặt lịch tham quan</p>
-            <h2>Chọn một ngày phù hợp với gia đình bạn.</h2>
-            <p>Đội ngũ Cocoon sẽ liên hệ xác nhận trong vòng 24 giờ và chuẩn bị thông tin đúng với độ tuổi của trẻ.</p>
-            <ul class="contact-list">
-              <li><a href="tel:+84905366576">0905 366 576</a></li>
-              <li><a href="mailto:admin@cocoon.edu.vn">admin@cocoon.edu.vn</a></li>
-              <li>78 Trương Chí Cương, Hải Châu, Đà Nẵng</li>
-            </ul>
-          </div>
-          <form class="tour-form" data-tour-form>
-            <div class="field"><label for="parent-name">Tên phụ huynh *</label><input id="parent-name" name="parentName" autocomplete="name" required></div>
-            <div class="field"><label for="phone">Số điện thoại *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
-            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
-            <div class="field"><label for="child-dob">Ngày sinh của trẻ *</label><input id="child-dob" name="childDob" type="date" required></div>
-            <div class="field"><label for="tour-date">Ngày muốn tham quan * (Thứ 2–7)</label><input id="tour-date" name="tourDate" type="date" required></div>
-            <div class="field"><label for="source">Bạn biết đến Cocoon từ đâu?</label><select id="source" name="source"><option value="">Chọn một câu trả lời</option><option>Facebook / Instagram</option><option>Google</option><option>Bạn bè giới thiệu</option><option>Sự kiện</option><option>Khác</option></select></div>
-            <div class="field field-wide"><label for="message">Câu hỏi dành cho Cocoon</label><textarea id="message" name="message" rows="3"></textarea></div>
-            <div class="field-wide"><button class="btn btn-primary" type="submit">Đặt lịch của tôi</button><p class="form-status" data-form-status role="status" aria-live="polite"></p></div>
-          </form>
-        </div>
-
-        <section class="visit-process" aria-labelledby="visit-title">
-          <div class="section-intro"><p class="eyebrow">Bạn sẽ trải nghiệm gì?</p><h2 id="visit-title">Một chuyến thăm thật nhẹ nhàng.</h2></div>
-          <div class="step-grid">
-            <article><b>1</b><h3>Đặt lịch</h3><p>Chọn ngày phù hợp. Chúng tôi xác nhận trong 24 giờ.</p></article>
-            <article><b>2</b><h3>Đến trường</h3><p>Được chào đón tại cổng — không giấy tờ, không áp lực.</p></article>
-            <article><b>3</b><h3>Khám phá</h3><p>Xem lớp học, khu vườn, gặp giáo viên và hỏi bất cứ điều gì.</p></article>
-            <article><b>4</b><h3>Tự quyết định</h3><p>Nếu Cocoon phù hợp, chúng tôi sẽ hướng dẫn bước tiếp theo.</p></article>
-          </div>
-        </section>
-
-        <div class="enrollment-grid">
-          <section class="enrollment-steps">
-            <p class="eyebrow">Quy trình nhập học</p>
-            <ol>
-              <li><b>Đặt lịch tham quan</b><span>Gặp đội ngũ và xem trường trong hoạt động thực tế.</span></li>
-              <li><b>Nhận bộ hồ sơ</b><span>Đơn đăng ký, biểu phí và danh sách giấy tờ.</span></li>
-              <li><b>Nộp đơn</b><span>Gửi lại hồ sơ đã hoàn thiện.</span></li>
-              <li><b>Xác nhận chỗ</b><span>Đóng phí ghi danh để giữ chỗ cho trẻ.</span></li>
-              <li><b>Chào mừng đến Cocoon</b><span>Nhận bộ hướng dẫn trước ngày đầu tiên.</span></li>
-            </ol>
-          </section>
-          <aside class="tuition-card">
-            <p class="eyebrow">Học phí</p>
-            <h2>Rõ ràng từ đầu.</h2>
-            <p>Mức học phí đơn giản, chỉ có khác biệt nhỏ giữa các nhóm tuổi và không có khoản phí ẩn, giúp gia đình tự tin lên kế hoạch trước. Bữa ăn và các hoạt động tiêu chuẩn được trình bày rõ trong biểu phí.</p>
-            <a class="btn btn-outline" href="mailto:admin@cocoon.edu.vn?subject=Yêu cầu biểu phí Cocoon">Nhận biểu phí đầy đủ</a>
-          </aside>
-        </div>
-
-        <section class="faq" id="faq" aria-labelledby="faq-title">
-          <div class="section-intro"><p class="eyebrow">Câu hỏi thường gặp</p><h2 id="faq-title">Cứ hỏi chúng tôi bất cứ điều gì.</h2></div>
-          <details><summary>Cocoon có nhận trẻ nhập học giữa năm không?</summary><p>Có, tùy tình trạng chỗ trống. Hãy liên hệ để chúng tôi kiểm tra lớp phù hợp.</p></details>
-          <details><summary>Trẻ chưa từng tiếp xúc tiếng Anh có phù hợp không?</summary><p>Hoàn toàn phù hợp. Trẻ được thấm ngôn ngữ trong môi trường hằng ngày và không cần có nền tảng trước đó.</p></details>
-          <details><summary>Có thể tham quan vào thứ Bảy không?</summary><p>Có. Hãy chọn thứ Bảy trong form và chúng tôi sẽ xác nhận khung giờ.</p></details>
-          <details><summary>Cần những giấy tờ nào để nhập học?</summary><p>Danh sách cụ thể sẽ có trong bộ hồ sơ, thường gồm đơn đăng ký, giấy khai sinh, hồ sơ sức khỏe và giấy tờ của người giám hộ.</p></details>
-        </section>
-
-        <div class="contact-map">
-          <div><p class="eyebrow">Bạn thích trò chuyện trực tiếp?</p><h2>Chúng tôi luôn sẵn lòng.</h2><p><a href="tel:+84905366576">0905 366 576</a><br><a href="mailto:admin@cocoon.edu.vn">admin@cocoon.edu.vn</a><br>78 Trương Chí Cương, Hòa Cường Nam, Hải Châu, Đà Nẵng</p></div>
-          <iframe title="Bản đồ đến Cocoon Montessori Preschool" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.6955070517815!2d108.22290927629847!3d16.029358684644436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x314219253648baf3%3A0x3a50e14a90117b76!2sCocoon%20Montessori%20Preschool%20(International%20Kindergarten%20in%20Da%20Nang)!5e0!3m2!1sen!2s!4v1785428053624!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-brand"><a href="#top" aria-label="Về đầu trang"><img src="assets/brand-lockup.jpg" alt="Cocoon Education"></a><p>Một môi trường được xây quanh trẻ.</p></div>
-      <nav class="footer-links" aria-label="Khám phá"><strong>Khám phá</strong><a href="#triethoc">Triết lý</a><a href="#chuongtrinh">Chương trình</a><a href="#doisong">Đời sống</a><a href="#cosovatchat">Cơ sở vật chất</a></nav>
-      <nav class="footer-links" aria-label="Thông tin"><strong>Thông tin</strong><a href="#taisao">Vì sao Cocoon</a><a href="#testimonials">Lời phụ huynh</a><a href="#tuyensinh">Tuyển sinh</a><a href="#faq">FAQ</a></nav>
-      <div class="footer-contact"><strong>Liên hệ</strong><a href="tel:+84905366576">0905 366 576</a><a href="mailto:admin@cocoon.edu.vn">admin@cocoon.edu.vn</a><span>78 Trương Chí Cương, Hải Châu, Đà Nẵng</span></div>
+    <div class="progress">
+      <div class="progress-label"><span>Progress</span><span data-progress-text>0%</span></div>
+      <div class="bar" role="progressbar" aria-label="Website progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress><span></span></div>
     </div>
-  </footer>
-  <button class="scroll-top-button" type="button" data-scroll-top aria-label="Lên đầu trang" aria-hidden="true" tabindex="-1">↑</button>
-  <script src="assets/main.js?v=20260731-8"></script>
+
+    <button class="btn" type="button" data-reload>Check again</button>
+  </section>
+</main>
+
+<footer>© <span data-year>2026</span> · All rights reserved.</footer>
+
+<script>
+  const setYear = ({ selector }) => {
+    const el = document.querySelector(selector);
+    if (el) el.textContent = String(new Date().getFullYear());
+  };
+
+  const animateProgress = ({ barSelector, textSelector, value }) => {
+    const bar = document.querySelector(barSelector);
+    const text = document.querySelector(textSelector);
+    if (!bar) return;
+    requestAnimationFrame(() => {
+      bar.firstElementChild.style.width = value + '%';
+      bar.setAttribute('aria-valuenow', String(value));
+      if (text) text.textContent = value + '%';
+    });
+  };
+
+  const bindReload = ({ selector }) => {
+    const btn = document.querySelector(selector);
+    if (btn) btn.addEventListener('click', () => window.location.reload());
+  };
+
+  setYear({ selector: '[data-year]' });
+  animateProgress({ barSelector: '[data-progress]', textSelector: '[data-progress-text]', value: 80 });
+  bindReload({ selector: '[data-reload]' });
+</script>
 </body>
 </html>
